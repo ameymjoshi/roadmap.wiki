@@ -8,7 +8,7 @@
    c. POC details, etc
 
 ## Topics
-1. GIT
+1. [GIT](https://github.com/ameymjoshi/roadmap/wiki/Git)
 2. Java integration in VS code
 3. Algo practice
 4. Build (checkstyle/code coverage/etc)
