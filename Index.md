@@ -19,9 +19,11 @@
 9. Cloud
 10. Monitoring
 
-## ![](https://image.freepik.com/free-vector/coding-system-banner_87720-2994.jpg)Tech stack
+## Tech stack
 1. Search functionality
 2. REST
 3. Database (Mongo, etc)
 4. TDD/BDD
 5. CI/CD tools (Github actions) 
+
+![](https://image.freepik.com/free-vector/coding-system-banner_87720-2994.jpg)
