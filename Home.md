@@ -1,1 +1,1 @@
-Nothing to see here. Start from Index page.
+Nothing to see here. Start from [Index](https://github.com/ameymjoshi/roadmap/wiki/Index) page.
