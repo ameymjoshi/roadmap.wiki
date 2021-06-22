@@ -6,3 +6,22 @@
    a. Imp details about tech
    b. Links & attachments
    c. POC details, etc
+
+## Topics
+1. GIT
+2. Java integration in VS code
+3. Algo practice
+4. Build (checkstyle/code coverage/etc)
+5. Test
+6. Package/artifactory
+7. Deployments
+8. Containerization
+9. Cloud
+10. Monitoring
+
+## ![](https://image.freepik.com/free-vector/coding-system-banner_87720-2994.jpg)Tech stack
+1. Search functionality
+2. REST
+3. Database (Mongo, etc)
+4. TDD/BDD
+5. CI/CD tools (Github actions) 
